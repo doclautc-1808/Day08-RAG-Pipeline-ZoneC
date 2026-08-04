@@ -79,10 +79,10 @@ Xem code mẫu (DeepEval/RAGAS/TruLens) chi tiết trong `README.md` gốc mục
 
 | Thành viên | MSSV | Nhiệm vụ | Trạng thái |
 |-----------|------|----------|------------|
-| | | | |
-| | | | |
-| | | | |
-| | | | |
+| Nguyễn Việt Anh | 2A202601144 | | |
+| Nguyễn Bùi Anh Tuấn | 2A202601208 | | |
+| Nguyễn Ngọc Chi | 2A202602024 | | |
+| Đào Chí Hiển | 2A202601066 | | |
 
 ---
 
