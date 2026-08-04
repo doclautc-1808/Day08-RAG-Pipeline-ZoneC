@@ -4,15 +4,15 @@ requests>=2.31.0
 numpy>=1.24.0
 
 # Task 2 - Crawling
-litellm==1.94.1
-crawl4ai>=0.3.0
+crawl4ai==0.8.5
+litellm==1.74.15
 
 # Task 3 - Document conversion
 markitdown[pdf]>=0.1.0
 fpdf2>=2.7.0
 
 # Task 4 - Chunking & Indexing
-langchain-text-splitters>=0.2.0
+langchain-text-splitters==0.2.4
 chromadb>=0.5.0
 
 # Task 4/5 - Embedding provider (mac dinh: sentence_transformers, local, khong can API key)
@@ -37,7 +37,10 @@ streamlit>=1.35.0
 # Group project - Evaluation
 ragas==0.1.21
 datasets>=2.14.0
-langchain-openai>=0.1.0
+langchain==0.2.17
+langchain-core==0.2.43
+langchain-community==0.2.19
+langchain-openai==0.1.25
 
 # Testing (dung de cham diem bai ca nhan)
 pytest>=7.0.0
