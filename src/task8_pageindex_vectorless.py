@@ -13,7 +13,7 @@ load_dotenv()
 
 BASE_DIR = Path(__file__).parent.parent
 STANDARDIZED_DIR = BASE_DIR / "data" / "standardized"
-PAGEINDEX_API_KEY = os.getenv("PAGEINDEX_API_KEY", "4b2429e6821940a09d4681b6c1fd234e")
+PAGEINDEX_API_KEY = os.getenv("PAGEINDEX_API_KEY", "")
 
 
 def upload_documents():
